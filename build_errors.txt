@@ -1,0 +1,6 @@
+
+> time-table-creator@0.0.0 build
+> tsc -b && vite build
+
+src/components/ui/sonner.tsx(13,6): error TS2456: Type alias 'ToasterProps' circularly references itself.
+src/components/ui/sonner.tsx(45,10): error TS2303: Circular definition of import alias 'Toaster'.

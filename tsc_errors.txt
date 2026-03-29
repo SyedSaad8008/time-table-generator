@@ -1,0 +1,58 @@
+﻿src/App.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/App.tsx(4,25): error TS2307: Cannot find module './components/ui/sonner' or its corresponding type declarations.
+src/components/timetable/InputForm.tsx(2,24): error TS2307: Cannot find module '../ui/button' or its corresponding type declarations.
+src/components/timetable/InputForm.tsx(3,23): error TS2307: Cannot find module '../ui/input' or its corresponding type declarations.
+src/components/timetable/InputForm.tsx(4,23): error TS2307: Cannot find module '../ui/label' or its corresponding type declarations.
+src/components/timetable/InputForm.tsx(5,26): error TS2307: Cannot find module '../ui/checkbox' or its corresponding type declarations.
+src/components/timetable/InputForm.tsx(6,58): error TS2307: Cannot find module '../ui/card' or its corresponding type declarations.
+src/components/timetable/InputForm.tsx(7,10): error TS1484: 'TimetableFormData' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/timetable/InputForm.tsx(7,29): error TS1484: 'Subject' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/timetable/InputForm.tsx(7,38): error TS1484: 'Lab' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/timetable/InputForm.tsx(7,43): error TS1484: 'Section' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/timetable/InputForm.tsx(7,43): error TS6133: 'Section' is declared but its value is never read.
+src/components/timetable/InputForm.tsx(108,89): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(112,87): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(116,96): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(120,94): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(124,94): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(128,92): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(132,93): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(136,91): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(141,106): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(145,108): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(160,58): error TS6133: 'idx' is declared but its value is never read.
+src/components/timetable/InputForm.tsx(162,92): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(179,50): error TS6133: 'idx' is declared but its value is never read.
+src/components/timetable/InputForm.tsx(183,67): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(187,89): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(191,81): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(191,149): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(210,46): error TS6133: 'idx' is declared but its value is never read.
+src/components/timetable/InputForm.tsx(214,67): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(218,89): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(222,114): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(226,81): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/timetable/InputForm.tsx(226,145): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/timetable/TimetablePreview.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/timetable/TimetablePreview.tsx(2,10): error TS1484: 'SectionTimetable' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/timetable/TimetablePreview.tsx(2,28): error TS1484: 'TimetableSlot' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/timetable/TimetablePreview.tsx(3,58): error TS2307: Cannot find module '../ui/card' or its corresponding type declarations.
+src/components/timetable/TimetablePreview.tsx(4,24): error TS2307: Cannot find module '../ui/button' or its corresponding type declarations.
+src/components/timetable/TimetablePreview.tsx(5,58): error TS2307: Cannot find module '../ui/tabs' or its corresponding type declarations.
+src/components/timetable/TimetablePreview.tsx(92,64): error TS6133: 'rowIdx' is declared but its value is never read.
+src/lib/pdfGenerator.ts(3,10): error TS1484: 'SectionTimetable' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/pdfGenerator.ts(3,28): error TS1484: 'TimetableSlot' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(2,5): error TS1484: 'CollegeSettings' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(3,5): error TS1484: 'SectionTimetable' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(4,5): error TS1484: 'TimetableSlot' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(5,5): error TS1484: 'TimetableFormData' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(6,5): error TS1484: 'SlotType' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(6,5): error TS6133: 'SlotType' is declared but its value is never read.
+src/lib/timetableEngine.ts(7,5): error TS1484: 'Lab' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(7,5): error TS6133: 'Lab' is declared but its value is never read.
+src/lib/timetableEngine.ts(8,5): error TS1484: 'Subject' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/timetableEngine.ts(8,5): error TS6133: 'Subject' is declared but its value is never read.
+src/lib/timetableEngine.ts(49,7): error TS6133: 'DAYS' is declared but its value is never read.
+src/pages/Index.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/pages/Index.tsx(4,10): error TS1484: 'TimetableFormData' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Index.tsx(4,29): error TS1484: 'SectionTimetable' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
